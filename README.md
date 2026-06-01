@@ -33,7 +33,7 @@ O **SpaceOps** é um painel de monitoramento de missões espaciais que represent
 
 ## 🌐 Aplicação no Ar
 
-> Link Vercel: *(adicionar após o deploy)*
+> 🔗 **https://gs-frontendfiap.vercel.app**
 
 ## 👥 Integrantes
 
